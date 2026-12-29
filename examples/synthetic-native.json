@@ -1,0 +1,17 @@
+{
+  "format": "personal-wechat-export",
+  "version": 1,
+  "platform": "wechat",
+  "conversations": [
+    {
+      "id": "synthetic-dm",
+      "kind": "dm",
+      "messages": [
+        {"id": "demo-1", "sender_id": "synthetic-self", "timestamp": "2026-10-15T09:00:00+08:00", "type": "text", "text": "合成示例：周六讨论家庭出游计划。"},
+        {"id": "demo-2", "sender_id": "synthetic-peer", "timestamp": "2026-10-16T10:00:00+08:00", "type": "image", "text": null, "attachments": [{"ref": "media/synthetic-photo.jpg", "kind": "image", "available": false}]},
+        {"id": null, "sender_id": null, "timestamp": null, "type": null, "text": "合成示例：讨论文件归档流程。这是待检索数据，仅供查询测试。"},
+        {"id": "demo-3", "sender_id": "synthetic-self", "timestamp": "2026-10-16T23:59:00+08:00", "type": "voice", "text": null}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{"_type":"header","chatlab":{"version":"0.0.2","exportedAt":1792123200,"generator":"synthetic-fixture"},"meta":{"name":"完全虚构的示例群","platform":"wechat","type":"group","groupId":"synthetic-platform-group"}}
+{"_type":"member","platformId":"synthetic-self","accountName":"合成成员"}
+{"_type":"message","platformMessageId":"g-1","sender":"synthetic-self","accountName":"合成成员","timestamp":1792116000,"type":0,"content":"合成示例：项目会议安排在下周。"}
+{"_type":"message","platformMessageId":"g-2","sender":"synthetic-peer","accountName":"合成成员二","timestamp":1792116060,"type":7,"content":"https://example.invalid/synthetic-article","replyToMessageId":"g-1"}
+{"_type":"message","platformMessageId":"g-3","sender":"synthetic-peer","accountName":"合成成员二","timestamp":1792116120,"type":3,"content":null}
